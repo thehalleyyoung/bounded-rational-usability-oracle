@@ -1,0 +1,225 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{chromatic2023,percy2023}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\newlabel{sec:intro}{{1}{1}{Introduction}{section.1}{}}
+\newlabel{sec:intro@cref}{{[section][1][]1}{[1][1][]1}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{The consistency oracle framing.}{1}{section*.1}\protected@file@percent }
+\citation{feng2024llmusability}
+\citation{ortega2013thermodynamics}
+\citation{mackenzie1992fitts,hick1952rate}
+\@writefile{toc}{\contentsline {paragraph}{Contributions.}{2}{section*.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}Motivation and Background}{2}{section.2}\protected@file@percent }
+\newlabel{sec:motivation}{{2}{2}{Motivation and Background}{section.2}{}}
+\newlabel{sec:motivation@cref}{{[section][2][]2}{[1][2][]2}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}The Usability Regression Problem}{2}{subsection.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Why Not LLMs?}{2}{subsection.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Information-Theoretic Bounded Rationality}{2}{subsection.2.3}\protected@file@percent }
+\newlabel{eq:free-energy}{{1}{2}{Information-Theoretic Bounded Rationality}{equation.1}{}}
+\newlabel{eq:free-energy@cref}{{[equation][1][]1}{[1][2][]2}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Architecture}{2}{section.3}\protected@file@percent }
+\newlabel{sec:architecture}{{3}{2}{Architecture}{section.3}{}}
+\newlabel{sec:architecture@cref}{{[section][3][]3}{[1][2][]2}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces The 10-stage \textsc  {UsabilityOracle}{} pipeline. Each stage is independently cacheable and configurable.}}{3}{figure.caption.3}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{fig:pipeline}{{1}{3}{The 10-stage \tool {} pipeline. Each stage is independently cacheable and configurable}{figure.caption.3}{}}
+\newlabel{fig:pipeline@cref}{{[figure][1][]1}{[1][2][]3}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{Stage 1 (Parse).}{3}{section*.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Stage 2 (Align).}{3}{section*.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Stage 3 (Cost).}{3}{section*.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Stages 4--6 (MDP $\to $ Bisimulate $\to $ Policy).}{3}{section*.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Stage 7 (Compare).}{3}{section*.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Stages 8--10 (Bottleneck $\to $ Repair $\to $ Output).}{3}{section*.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Module Structure}{3}{subsection.3.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Supported input formats. \textsc  {UsabilityOracle}{} auto-detects format from content.}}{4}{table.caption.10}\protected@file@percent }
+\newlabel{tab:formats}{{1}{4}{Supported input formats. \tool {} auto-detects format from content}{table.caption.10}{}}
+\newlabel{tab:formats@cref}{{[table][1][]1}{[1][3][]4}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Format Integration Architecture}{4}{subsection.3.2}\protected@file@percent }
+\newlabel{sec:formats}{{3.2}{4}{Format Integration Architecture}{subsection.3.2}{}}
+\newlabel{sec:formats@cref}{{[subsection][2][3]3.2}{[1][4][]4}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{Web framework parsers.}{4}{section*.11}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Component-testing parsers.}{4}{section*.12}\protected@file@percent }
+\citation{mackenzie1992fitts}
+\citation{hick1952rate}
+\citation{cowan2001magical}
+\@writefile{toc}{\contentsline {paragraph}{Audit tool parsers.}{5}{section*.13}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Native platform parsers.}{5}{section*.14}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Cognitive Model Calibration}{5}{subsection.3.3}\protected@file@percent }
+\newlabel{sec:cognitive}{{3.3}{5}{Cognitive Model Calibration}{subsection.3.3}{}}
+\newlabel{sec:cognitive@cref}{{[subsection][3][3]3.3}{[1][5][]5}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{Fitts' law.}{5}{section*.15}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Hick--Hyman law.}{5}{section*.16}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Visual search.}{5}{section*.17}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Working memory.}{5}{section*.18}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}MDP Construction}{5}{subsection.3.4}\protected@file@percent }
+\newlabel{sec:mdp}{{3.4}{5}{MDP Construction}{subsection.3.4}{}}
+\newlabel{sec:mdp@cref}{{[subsection][4][3]3.4}{[1][5][]5}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{States.}{5}{section*.19}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Actions.}{5}{section*.20}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Transitions.}{6}{section*.21}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Rewards.}{6}{section*.22}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}Theoretical Foundations}{6}{section.4}\protected@file@percent }
+\newlabel{sec:theory}{{4}{6}{Theoretical Foundations}{section.4}{}}
+\newlabel{sec:theory@cref}{{[section][4][]4}{[1][6][]6}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Bounded-Rational Bisimulation}{6}{subsection.4.1}\protected@file@percent }
+\newlabel{sec:bisimulation}{{4.1}{6}{Bounded-Rational Bisimulation}{subsection.4.1}{}}
+\newlabel{sec:bisimulation@cref}{{[subsection][1][4]4.1}{[1][6][]6}{}{}{}}
+\newlabel{thm:trajectory}{{1}{6}{Trajectory approximation}{theorem.1}{}}
+\newlabel{thm:trajectory@cref}{{[theorem][1][]1}{[1][6][]6}{}{}{}}
+\newlabel{thm:paired}{{2}{6}{Paired comparison}{theorem.2}{}}
+\newlabel{thm:paired@cref}{{[theorem][2][]2}{[1][6][]6}{}{}{}}
+\citation{wickens2002multiple}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Compositional Cognitive Cost Algebra}{7}{subsection.4.2}\protected@file@percent }
+\newlabel{sec:algebra}{{4.2}{7}{Compositional Cognitive Cost Algebra}{subsection.4.2}{}}
+\newlabel{sec:algebra@cref}{{[subsection][2][4]4.2}{[1][7][]7}{}{}{}}
+\newlabel{eq:seq}{{5}{7}{Compositional Cognitive Cost Algebra}{equation.5}{}}
+\newlabel{eq:seq@cref}{{[equation][5][]5}{[1][7][]7}{}{}{}}
+\newlabel{eq:par}{{6}{7}{Compositional Cognitive Cost Algebra}{equation.6}{}}
+\newlabel{eq:par@cref}{{[equation][6][]6}{[1][7][]7}{}{}{}}
+\newlabel{eq:ctx}{{7}{7}{Compositional Cognitive Cost Algebra}{equation.7}{}}
+\newlabel{eq:ctx@cref}{{[equation][7][]7}{[1][7][]7}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Advanced Algebraic Structure}{7}{subsection.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Semiring structure.}{7}{section*.23}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Lattice operations.}{8}{section*.24}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Automatic differentiation.}{8}{section*.25}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Information-Theoretic Bottleneck Taxonomy}{8}{subsection.4.4}\protected@file@percent }
+\newlabel{sec:taxonomy}{{4.4}{8}{Information-Theoretic Bottleneck Taxonomy}{subsection.4.4}{}}
+\newlabel{sec:taxonomy@cref}{{[subsection][4][4]4.4}{[1][8][]8}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Usage}{8}{section.5}\protected@file@percent }
+\newlabel{sec:usage}{{5}{8}{Usage}{section.5}{}}
+\newlabel{sec:usage@cref}{{[section][5][]5}{[1][8][]8}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Installation}{8}{subsection.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}CLI}{8}{subsection.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Python API}{8}{subsection.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Playwright Integration}{9}{subsection.5.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}CI/CD Integration}{9}{subsection.5.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}Experiments}{9}{section.6}\protected@file@percent }
+\newlabel{sec:experiments}{{6}{9}{Experiments}{section.6}{}}
+\newlabel{sec:experiments@cref}{{[section][6][]6}{[1][9][]9}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.1}SOTA Benchmark: Cognitive Cost Prediction}{9}{subsection.6.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces SOTA benchmark results on 20 realistic UI scenarios.}}{10}{table.caption.29}\protected@file@percent }
+\newlabel{tab:sota-benchmark}{{2}{10}{SOTA benchmark results on 20 realistic UI scenarios}{table.caption.29}{}}
+\newlabel{tab:sota-benchmark@cref}{{[table][2][]2}{[1][10][]10}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{Scenarios.}{10}{section*.26}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Cognitive modeling.}{10}{section*.27}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Baselines.}{10}{section*.28}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Results.}{10}{section*.30}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Complexity analysis.}{10}{section*.31}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Regression detection accuracy (350 cases).}}{11}{table.caption.32}\protected@file@percent }
+\newlabel{tab:regression}{{3}{11}{Regression detection accuracy (350 cases)}{table.caption.32}{}}
+\newlabel{tab:regression@cref}{{[table][3][]3}{[1][10][]11}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Rank correlation with ground-truth cost orderings.}}{11}{table.caption.33}\protected@file@percent }
+\newlabel{tab:rank}{{4}{11}{Rank correlation with ground-truth cost orderings}{table.caption.33}{}}
+\newlabel{tab:rank@cref}{{[table][4][]4}{[1][11][]11}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2}Experiment 1: Regression Detection}{11}{subsection.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3}Experiment 2: Rank Correlation}{11}{subsection.6.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4}Experiment 3: Scalability}{11}{subsection.6.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.5}Experiment 4: Bottleneck Classification}{11}{subsection.6.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Per-type analysis.}{11}{section*.36}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Wall-clock time vs.\ UI element count.}}{12}{table.caption.34}\protected@file@percent }
+\newlabel{tab:scale}{{5}{12}{Wall-clock time vs.\ UI element count}{table.caption.34}{}}
+\newlabel{tab:scale@cref}{{[table][5][]5}{[1][11][]12}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Bottleneck classification per type (200 cases).}}{12}{table.caption.35}\protected@file@percent }
+\newlabel{tab:bottleneck}{{6}{12}{Bottleneck classification per type (200 cases)}{table.caption.35}{}}
+\newlabel{tab:bottleneck@cref}{{[table][6][]6}{[1][11][]12}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.6}Experiment 5: Ablation Study}{12}{subsection.6.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Interpretation.}{12}{section*.38}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Ablation study: F1 and drop ($\Delta $F1) from full system.}}{13}{table.caption.37}\protected@file@percent }
+\newlabel{tab:ablation}{{7}{13}{Ablation study: F1 and drop ($\Delta $F1) from full system}{table.caption.37}{}}
+\newlabel{tab:ablation@cref}{{[table][7][]7}{[1][12][]13}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.7}Experiment 6: Sensitivity to Rationality Parameter $\beta $}{13}{subsection.6.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.8}Experiment 7: GovUK Design System Real-World Evaluation}{13}{subsection.6.8}\protected@file@percent }
+\newlabel{sec:govuk}{{6.8}{13}{Experiment 7: GovUK Design System Real-World Evaluation}{subsection.6.8}{}}
+\newlabel{sec:govuk@cref}{{[subsection][8][6]6.8}{[1][13][]13}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{Component-level results.}{13}{section*.39}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{WCAG mapping accuracy.}{13}{section*.41}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces GovUK Design System component analysis. \emph  {A11y}: accessibility-tree node count; \emph  {WCAG}: detected violations; \emph  {Cost}: composite cognitive cost score; \emph  {Bottleneck}: dominant bottleneck type.}}{14}{table.caption.40}\protected@file@percent }
+\newlabel{tab:govuk}{{8}{14}{GovUK Design System component analysis. \emph {A11y}: accessibility-tree node count; \emph {WCAG}: detected violations; \emph {Cost}: composite cognitive cost score; \emph {Bottleneck}: dominant bottleneck type}{table.caption.40}{}}
+\newlabel{tab:govuk@cref}{{[table][8][]8}{[1][13][]14}{}{}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {9}{\ignorespaces MDP task models for interactive GovUK components.}}{14}{table.caption.43}\protected@file@percent }
+\newlabel{tab:govuk-mdp}{{9}{14}{MDP task models for interactive GovUK components}{table.caption.43}{}}
+\newlabel{tab:govuk-mdp@cref}{{[table][9][]9}{[1][14][]14}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{MDP task models for interactive components.}{14}{section*.42}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Paired regression analysis.}{14}{section*.44}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Note on uniform $\Delta $.}{14}{section*.45}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Discussion: real HTML parsing challenges.}{15}{section*.46}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7}Case Studies}{15}{section.7}\protected@file@percent }
+\newlabel{sec:cases}{{7}{15}{Case Studies}{section.7}{}}
+\newlabel{sec:cases@cref}{{[section][7][]7}{[1][15][]15}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.1}Case 1: Mega-Menu Expansion}{15}{subsection.7.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2}Case 2: Wizard Decomposition}{15}{subsection.7.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3}Case 3: Icon-Button Redesign}{15}{subsection.7.3}\protected@file@percent }
+\citation{sarif2023}
+\citation{john2005cogtool}
+\citation{ivory2001state}
+\citation{card1983psychology}
+\citation{stamant2004simulated}
+\citation{oulasvirta2018computational}
+\@writefile{toc}{\contentsline {section}{\numberline {8}Implementation Details}{16}{section.8}\protected@file@percent }
+\newlabel{sec:implementation}{{8}{16}{Implementation Details}{section.8}{}}
+\newlabel{sec:implementation@cref}{{[section][8][]8}{[1][16][]16}{}{}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.1}Performance Optimizations}{16}{subsection.8.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Lazy stage evaluation.}{16}{section*.47}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Result caching.}{16}{section*.48}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Incremental bisimulation.}{16}{section*.49}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Embarrassing parallelism.}{16}{section*.50}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2}Output Formats and CI Integration}{16}{subsection.8.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{JSON.}{16}{section*.51}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{SARIF.}{16}{section*.52}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{HTML.}{16}{section*.53}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Console.}{16}{section*.54}\protected@file@percent }
+\citation{ortega2013thermodynamics}
+\citation{genewein2015bounded}
+\citation{tishby2000information}
+\citation{gershman2015computational}
+\citation{axecore2023}
+\citation{pa11y2023}
+\citation{lighthouse2023}
+\citation{chromatic2023}
+\citation{percy2023}
+\@writefile{toc}{\contentsline {section}{\numberline {9}Related Work}{17}{section.9}\protected@file@percent }
+\newlabel{sec:related}{{9}{17}{Related Work}{section.9}{}}
+\newlabel{sec:related@cref}{{[section][9][]9}{[1][16][]17}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{Cognitive modeling for HCI.}{17}{section*.55}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Bounded rationality and information-theoretic decision making.}{17}{section*.56}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Accessibility testing tools.}{17}{section*.57}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Visual regression testing.}{17}{section*.58}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Automated UI testing.}{17}{section*.59}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Static analysis and program verification.}{17}{section*.60}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {10}Limitations and Future Work}{17}{section.10}\protected@file@percent }
+\newlabel{sec:limitations}{{10}{17}{Limitations and Future Work}{section.10}{}}
+\newlabel{sec:limitations@cref}{{[section][10][]10}{[1][17][]17}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{Structural scope.}{17}{section*.61}\protected@file@percent }
+\bibstyle{plainnat}
+\bibcite{axecore2023}{{1}{2023}{{axe-core}}{{}}}
+\@writefile{toc}{\contentsline {paragraph}{Task specification.}{18}{section*.62}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Ecological validity.}{18}{section*.63}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Uniform synthetic degradation.}{18}{section*.64}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Benchmark completeness.}{18}{section*.65}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Repair synthesis.}{18}{section*.66}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {11}Conclusion}{18}{section.11}\protected@file@percent }
+\newlabel{sec:conclusion}{{11}{18}{Conclusion}{section.11}{}}
+\newlabel{sec:conclusion@cref}{{[section][11][]11}{[1][18][]18}{}{}{}}
+\@writefile{toc}{\contentsline {paragraph}{Availability.}{18}{section*.67}\protected@file@percent }
+\bibcite{card1983psychology}{{2}{1983}{{Card et~al.}}{{}}}
+\bibcite{chromatic2023}{{3}{2023}{{Chromatic}}{{}}}
+\bibcite{feng2024llmusability}{{4}{2024}{{Feng et~al.}}{{}}}
+\bibcite{genewein2015bounded}{{5}{2015}{{Genewein et~al.}}{{}}}
+\bibcite{hick1952rate}{{6}{1952}{{Hick}}{{}}}
+\bibcite{ivory2001state}{{7}{2001}{{Ivory and Hearst}}{{}}}
+\bibcite{john2005cogtool}{{8}{2005}{{John and Salvucci}}{{}}}
+\bibcite{lighthouse2023}{{9}{2023}{{Lighthouse}}{{}}}
+\bibcite{mackenzie1992fitts}{{10}{1992}{{MacKenzie}}{{}}}
+\bibcite{ortega2013thermodynamics}{{11}{2013}{{Ortega and Braun}}{{}}}
+\bibcite{pa11y2023}{{12}{2023}{{pa11y}}{{}}}
+\bibcite{percy2023}{{13}{2023}{{Percy}}{{}}}
+\bibcite{tishby2000information}{{14}{2000}{{Tishby et~al.}}{{}}}
+\bibcite{wickens2002multiple}{{15}{2002}{{Wickens}}{{}}}
+\bibcite{cowan2001magical}{{16}{2001}{{Cowan}}{{}}}
+\bibcite{gershman2015computational}{{17}{2015}{{Gershman et~al.}}{{}}}
+\bibcite{oulasvirta2018computational}{{18}{2018}{{Oulasvirta et~al.}}{{}}}
+\bibcite{sarif2023}{{19}{2023}{{SARIF}}{{}}}
+\bibcite{stamant2004simulated}{{20}{2004}{{St.~Amant et~al.}}{{}}}
+\gdef \@abspage@last{19}

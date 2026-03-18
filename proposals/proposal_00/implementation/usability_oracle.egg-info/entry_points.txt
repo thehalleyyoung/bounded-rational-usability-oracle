@@ -1,0 +1,2 @@
+[console_scripts]
+usability-oracle = usability_oracle.cli.main:cli
